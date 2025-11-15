@@ -1,0 +1,45 @@
+.hero-section {
+	display: flex;
+	align-items: center;
+	background: #1f1f1f;
+	height: 100vh;
+
+	&__container {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	&__container-for-photo {
+		width: 150px;
+		height: 150px;
+		border: 2px solid #cccccc;
+		border-radius: 50%;
+		background: url(/img/im.png) no-repeat 30% 26%;
+		background-size: cover;
+		margin-right: 50px;
+		flex-shrink: 0; /* якщо стоїть у flex-контейнері — щоб не стискався */
+	}
+
+	&__text {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&__title {
+		font-style: normal;
+		font-weight: 800;
+		font-size: 72px;
+		line-height: 110%;
+	}
+
+	&__slogan {
+		font-style: normal;
+		font-weight: 300;
+		font-size: 24px;
+		line-height: 33px;
+	}
+}
+.accent {
+	color: var(--color-brand-pink);
+}

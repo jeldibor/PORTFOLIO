@@ -1,0 +1,167 @@
+.portfolio-section {
+	&__title {
+		font-style: normal;
+		font-weight: 800;
+		font-size: 48px;
+		line-height: 0.7;
+		display: block;
+		margin: 0 auto 90px;
+		text-align: center;
+	}
+	&__title::after {
+		content: '';
+		display: block;
+		width: 60px;
+		height: 0px;
+		border: 4px solid var(--color-brand-pink);
+		border-radius: 4px;
+		margin: 12px auto 0;
+	}
+}
+
+.portfolio-section__container {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	justify-items: center;
+	align-items: center;
+}
+
+.portfolio-card {
+	position: relative;
+	display: flex;
+	width: 350px;
+	overflow: visible; /* щоб info виїжджав */
+	padding: 25px;
+	border-radius: 10px;
+	background: #1f1f1f;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+	&__preview {
+		width: 300px;
+		flex-shrink: 0;
+
+		h3 {
+			color: var(--color-brand-pink);
+			margin-bottom: 15px;
+			font-family: 'Open Sans';
+			font-style: normal;
+			font-weight: 600;
+			font-size: 24px;
+			line-height: 33px;
+		}
+	}
+
+	&__img {
+		border-radius: 10px;
+		height: 170px;
+	}
+
+	&__metods {
+		display: flex;
+		gap: 15px;
+
+		p {
+			border: 1px solid #ffffff;
+			border-radius: 5px;
+			padding: 4px 6px;
+			font-style: normal;
+			font-weight: 400;
+			font-size: 14px;
+			line-height: 19px;
+		}
+	}
+
+	&__info {
+		position: absolute;
+		top: 0;
+		left: 100%; /* праворуч від прев’ю */
+		height: 100%;
+		width: 250px;
+		padding: 40px;
+		border-radius: 10px;
+		background: #1f1f1f;
+		box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+		color: white;
+		padding: 20px;
+		box-sizing: border-box;
+		transform: translateX(-20px); /* трохи зсунутий вправо */
+		opacity: 0; /* спочатку невидимий */
+		transition: transform 0.3s ease, opacity 0.3s ease;
+
+		&:hover {
+			box-shadow: 0 5px 15px rgba(230, 95, 120, 0.35);
+		}
+	}
+	&__info-2 {
+		position: absolute;
+		top: 0;
+		right: 100%; /* праворуч від прев’ю */
+		width: 250px;
+		height: 100%;
+		border-radius: 10px;
+		background: #1f1f1f;
+		box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+		color: white;
+		padding: 20px;
+		box-sizing: border-box;
+		transform: translateX(20px); /* трохи зсунутий вправо */
+		opacity: 0; /* спочатку невидимий */
+		transition: transform 0.3s ease, opacity 0.3s ease;
+
+		&:hover {
+			box-shadow: 0 5px 15px rgba(230, 95, 120, 0.35);
+		}
+	}
+}
+
+.portfolio-card:hover .portfolio-card__info {
+	transform: translateX(0); /* з’являється поруч */
+	opacity: 1;
+	margin-left: 20px;
+	box-shadow: 0 5px 15px rgba(230, 95, 120, 0.35);
+}
+
+.portfolio-card:hover .portfolio-card__info-2 {
+	transform: translateX(0); /* з’являється поруч */
+	opacity: 1;
+	margin-right: 20px;
+	box-shadow: 0 5px 15px rgba(230, 95, 120, 0.35);
+}
+
+@media (max-width: 950px) {
+	.portfolio-section__container {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+	}
+	.portfolio-card {
+		flex-direction: column;
+		padding: 15px;
+
+		&__preview {
+			width: 100%;
+			display: flex;
+			flex-direction: column;
+		}
+
+		&__info,
+		&__info-2 {
+			position: static;
+			width: 100%;
+			transform: none;
+			opacity: 1;
+			margin-top: 15px;
+			box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+			transition: none;
+		}
+	}
+	.portfolio-card:hover .portfolio-card__info,
+	.portfolio-card:hover .portfolio-card__info-2 {
+		transform: none !important;
+		opacity: 1 !important;
+		margin: 15px 0 0 0 !important;
+		box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25) !important;
+	}
+}

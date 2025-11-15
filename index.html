@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Portfolio</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./scss/main.min.css" />
+	</head>
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header__container">
+					<nav class="header__nav">
+						<a href="#" class="header__logo">
+							<img src="./img/logo.jpg" alt="logo" />
+						</a>
+						<ul class="header__list">
+							<li><a class="header__link" href="#aboute">about</a></li>
+							<li><a class="header__link" href="#experience">experience</a></li>
+							<li><a class="header__link" href="#skill">skill</a></li>
+							<li><a class="header__link" href="#portfolio">portfolio</a></li>
+							<li><a class="header__link" href="#contact">contact</a></li>
+						</ul>
+					</nav>
+					<a
+						href="./files/Valuyev_Volodymyr_CV.pdf"
+						target="_blank"
+						class="header__button"
+						>Resume</a
+					>
+				</div>
+			</div>
+		</header>
+		<main>
+			<section class="hero-section">
+				<div class="container">
+					<div class="hero-section__container">
+						<div class="hero-section__container-for-photo"></div>
+						<div class="hero-section__text">
+							<h1 class="hero-section__title">
+								Valuiev <span class="accent">Volodymyr</span>
+							</h1>
+							<p class="hero-section__slogan">
+								I design and build things on the internet.
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section id="aboute" class="about-section section">
+				<div class="container">
+					<h2 class="about-section__title">About Me</h2>
+					<div class="about-section__container">
+						<div class="about-section__photo">
+							<img src="./img/logo.png" alt="" />
+						</div>
+						<div class="about-section__text">
+							<div class="about-section__about-text">
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+								fugit, assumenda non architecto consectetur voluptatum ea.
+								Adipisci minima voluptas quaerat mollitia animi itaque pariatur
+								sit dicta, quisquam fugiat ea consequuntur.
+							</div>
+							<div class="about-section__contact">
+								<div class="about-section__contact-container">
+									<ul class="about-section__list">
+										<li>Email:</li>
+										<li>Location:</li>
+										<li>Age:</li>
+									</ul>
+									<ul class="about-section__list">
+										<li>jeldibor@icloud.com</li>
+										<li>Kyiv, Ukraine</li>
+										<li>24</li>
+									</ul>
+								</div>
+								<div class="about-section__contact-container">
+									<ul class="about-section__list">
+										<li>Nationality:</li>
+										<li>Education:</li>
+										<li>Degree:</li>
+									</ul>
+									<ul class="about-section__list">
+										<li>Ukrainian</li>
+										<li>Kherson National Technical University (KNTU)</li>
+										<li>Master's</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section id="skill" class="skills-section section">
+				<div class="container">
+					<h2 class="skills-section__title">Skill</h2>
+					<div class="skills-section__container">
+						<div class="card">
+							<div class="card__inner">
+								<div class="card__front">
+									<svg class="card__icons">
+										<use href="./img/symbol-defs.svg#icon-code"></use>
+									</svg>
+									<h3>Basics of Typesetting</h3>
+								</div>
+								<div class="card__back">
+									<div>
+										<ul>
+											<li>• HTML5, CSS3, SCSS / SASS</li>
+											<li>• BEM methodology</li>
+											<li>• Flexbox, Grid Layout</li>
+											<li>• Responsive, cross-browser, pixel-perfect layout</li>
+											<li>
+												• SVG sprites — creating and optimizing icons for the
+												web
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="card__inner">
+								<div class="card__front">
+									<div class="card__flex-icon">
+										<svg class="card__icons">
+											<use href="./img/symbol-defs.svg#icon-figma"></use>
+										</svg>
+										<svg class="card__icons">
+											<use href="./img/symbol-defs.svg#icon-github"></use>
+										</svg>
+									</div>
+									<h3>Tools and Work Environment</h3>
+								</div>
+								<div class="card__back">
+									<div>
+										<ul>
+											<li>
+												• Figma — working with layouts, exporting elements,
+												layout using the design system
+											</li>
+											<li>• Git / GitHub — basic use for teamwork</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="card__inner">
+								<div class="card__front">
+									<svg class="card__icons">
+										<use href="./img/symbol-defs.svg#icon-js"></use>
+									</svg>
+									<h3>JavaScript (basic level)</h3>
+								</div>
+								<div class="card__back">
+									<div>
+										<ul>
+											<li>• Working with DOM</li>
+											<li>• Events, adaptive menus</li>
+											<li>• Implementing basic interactivity on the page</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="card__inner">
+								<div class="card__front">
+									<svg class="card__icons">
+										<use
+											href="./img/symbol-defs.svg#icon-essential_objeui"
+										></use>
+									</svg>
+									<h3>UI/UX and design principles</h3>
+								</div>
+								<div class="card__back">
+									<div>
+										<ul>
+											<li>• Understanding the structure of interfaces</li>
+											<li>• Focusing on user convenience</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section id="portfolio" class="portfolio-section section">
+				<div class="container">
+					<h2 class="portfolio-section__title">Portfolio</h2>
+					<div class="portfolio-section__container">
+						<div class="portfolio-card">
+							<div class="portfolio-card__preview">
+								<a href="https://jeldibor.github.io/My-bakery/" target="_blank"
+									><img
+										class="portfolio-card__img"
+										src="./img/my-bakery.jpg"
+										alt="My-bakery"
+								/></a>
+								<h3>My Bakery</h3>
+								<div class="portfolio-card__metods">
+									<p>html</p>
+									<p>scss</p>
+									<p>js</p>
+									<p>BAM</p>
+								</div>
+							</div>
+							<div class="portfolio-card__info">
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem
+								nihil dignissimos, illum repellat reprehenderit deleniti
+								corporis voluptates alias sed eos consectetur excepturi vero
+								veniam, laudantium ducimus neque quis cupiditate quia.
+							</div>
+						</div>
+						<div class="portfolio-card">
+							<div class="portfolio-card__preview">
+								<a
+									href="https://jeldibor.github.io/genius-homework-4/"
+									target="_blank"
+									><img
+										class="portfolio-card__img"
+										src="./img/beauti-zone.jpg"
+										alt="Beauti Zone"
+								/></a>
+								<h3>Beauti Zone</h3>
+								<div class="portfolio-card__metods">
+									<p>html</p>
+									<p>scss</p>
+									<p>js</p>
+									<p>BAM</p>
+								</div>
+							</div>
+							<div class="portfolio-card__info-2">
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem
+								nihil dignissimos, illum repellat reprehenderit deleniti
+								corporis voluptates alias sed eos consectetur excepturi vero
+								veniam, laudantium ducimus neque quis cupiditate quia.
+							</div>
+						</div>
+						<div class="portfolio-card">
+							<div class="portfolio-card__preview">
+								<a
+									href="https://jeldibor.github.io/Test-Site-Room/"
+									target="_blank"
+									><img
+										class="portfolio-card__img"
+										src="./img/cozy-home.jpg"
+										alt="Site-Room"
+								/></a>
+								<h3>Cozy Home</h3>
+								<div class="portfolio-card__metods">
+									<p>html</p>
+									<p>scss</p>
+									<p>BAM</p>
+								</div>
+							</div>
+							<div class="portfolio-card__info">
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem
+								nihil dignissimos, illum repellat reprehenderit deleniti
+								corporis voluptates alias sed eos consectetur excepturi vero
+								veniam, laudantium ducimus neque quis cupiditate quia.
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section id="contact" class="contact-section section">
+				<div class="container">
+					<h2 class="contact-section__title">Contact</h2>
+					<div class="contact-section__text">
+						I am currently seeking employment, so if you have a job or project
+						offer, or if you need more information, please do not hesitate to
+						contact me.
+					</div>
+					<a
+						class="contact-section__button"
+						href="https://t.me/jeldibor"
+						target="_blank"
+						>Write Message</a
+					>
+					<div>
+						<a href="https://github.com/jeldibor"
+							><svg class="contact-section__icons">
+								<use href="./img/symbol-defs.svg#icon-github"></use>
+							</svg>
+						</a>
+						<a href="https://t.me/jeldibor" target="_blank"
+							><svg class="contact-section__icons">
+								<use
+									href="./img/symbol-defs.svg#icon-telegram-brands-solid-full"
+								></use>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<script src="./JS/section.js"></script>
+	</body>
+</html>
